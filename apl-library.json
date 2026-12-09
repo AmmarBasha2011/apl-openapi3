@@ -1,20 +1,20 @@
 {
-  "name": "openapi3",
-  "package": "openapi3",
-  "version": "1.0.0",
-  "title": "مكتبة openapi3 — مكتبة openapi3 للغة APL للغة APL",
-  "description": "مكتبة openapi3 للغة APL. كلمات عربية للغة APL تلف حزمة openapi3.",
-  "entry": "openapi3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openapi3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openapi3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openapi3"
+ "name": "openapi3",
+ "package": "openapi3",
+ "version": "1.0.0",
+ "title": "مكتبة openapi3 للغة APL",
+ "description": "مكتبة openapi3 للغة APL. كلمات عربية للغة APL تلف حزمة openapi3.",
+ "entry": "openapi3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openapi3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openapi3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openapi3"
 }
